@@ -1,0 +1,8 @@
+leads.csv
+config.json
+queue.csv
+sent.csv
+reports/
+data/
+__pycache__/
+.venv/
